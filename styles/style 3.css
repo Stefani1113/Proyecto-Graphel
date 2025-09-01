@@ -1,0 +1,104 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(40, 39, 39);
+    border-bottom: 5px solid rgb(50, 152, 247);
+}
+.titulos{
+    display: flex;
+    flex-direction: row;
+}
+.titulo1{
+    color: white;
+    padding-top: 10px;
+    margin-left: 150px;
+}
+.titulo2{
+    color: rgb(50, 152, 247);
+    padding: 10px;
+}
+.lista{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin: 40px 0 0 500px;
+    gap: 35px;
+}
+.enlace a{
+    color: rgb(50, 152, 247);
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.contenedor{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(40, 39, 39);
+    padding: 20px 0 20px 160px;
+}
+.contenedor h1{
+    color: white;
+    font-size: 25px;
+}
+.contenedor1{
+    color: rgb(171, 171, 171);
+    background-color: white;
+    padding: 10px 160px 10px 5px;
+    margin: 15px 0 15px 395px;
+}
+.contenedor2{
+    color: white;
+    background-color: rgb(230, 60, 60);
+    padding: 15px 20px 15px 20px;
+    margin-left: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+h2{
+    font-size: 20px;
+}
+.bloque{
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 10px 10px 10px 140px;
+}
+.servicios{
+    width: 200%;
+}
+section h2{
+    font-size: 20px;
+}
+section{
+    background-color: rgb(234, 233, 233);
+    color: black;
+    padding: 10px 20px 10px 20px;
+    margin-bottom: 20px;
+    border: 2px solid rgb(214, 213, 213);
+}
+.quehacemos{
+    width: 100%;
+    background-color: rgb(60, 63, 68);
+    color: white;
+    padding: 25px 20px 30px 20px;
+    margin: 10px 130px 0 20px;
+}
+.quehacemos h2{
+    margin-top: 10px;
+}
+footer{
+    background-color: rgb(50, 152, 247);
+    padding: 20px 30px 30px;
+}
+footer p{
+    color: white;
+    text-align: center;
+    margin-top: 35px;
+}
+

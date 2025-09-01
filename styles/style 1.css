@@ -1,0 +1,114 @@
+body{
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+header{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(40, 39, 39);
+    border-bottom: 5px solid rgb(50, 152, 247);
+}
+.titulos{
+    display: flex;
+    flex-direction: row;
+}
+.titulo1{
+    color: white;
+    padding-top: 10px;
+    margin-left: 100px;
+}
+.titulo2{
+    color: rgb(50, 152, 247);
+    padding: 10px;
+}
+.lista{
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin: 40px 0 0 500px;
+    gap: 35px;
+}
+.enlace a{
+    color: rgb(50, 152, 247);
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+.imagen{
+    width: 100%;
+    height: 450px;
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: 0% 45%;
+    background-size: 2150px;
+    background-image: url('../assets/images/cabecera.jpg');
+}
+.texto h1{
+    font-size: 60px;
+}
+.texto p{
+    font-size: 20px;
+}
+.texto{
+    position: absolute;
+    color: white;
+    text-align: center;
+    top: 23%;
+    margin: 0 0 0 250px;
+}
+.contenedor{
+    display: flex;
+    flex-direction: row;
+    background-color: rgb(40, 39, 39);
+    padding: 20px 0 20px 160px;
+}
+.contenedor h1{
+    color: white;
+    font-size: 25px;
+}
+.contenedor1{
+    color: rgb(171, 171, 171);
+    background-color: white;
+    padding: 10px 160px 10px 5px;
+    margin: 15px 0 15px 395px;
+}
+.contenedor2{
+    color: white;
+    background-color: rgb(230, 60, 60);
+    padding: 15px 20px 15px 20px;
+    margin-left: 5px;
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+.bloque {
+    display: flex;
+    justify-content: space-around;
+    gap: 40px;
+    text-align: center;
+    margin: 40px 0 50px 0;
+}
+.bloque img {
+    width: 110px;
+    height: 110px;
+    margin: 0 auto;
+    display: block;
+}
+.bloque h1{
+    margin: 15px 0 0 0 ;
+} 
+.bloque p {
+    margin: 15px 0 0 0 ;
+    width: 350px;
+}
+footer{
+    background-color: rgb(50, 152, 247);
+    padding: 20px 30px 30px;
+}
+footer p{
+    color: white;
+    text-align: center;
+    margin-top: 35px;
+}
+
